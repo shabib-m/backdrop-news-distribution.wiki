@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-[![ توزيعة الاخبار باك دروب ](https://img.youtube.com/vi/PLHskke9Ls4z0/0.jpg)](https://www.youtube.com/watch?v=PLHskke9Ls4z0)
+[![ توزيعة الاخبار باك دروب ](https://img.youtube.com/vi/8JD0KFr4V9s/0.jpg)](https://www.youtube.com/watch?v=8JD0KFr4V9s)
 
 # 🌍 أهلاً بك في الويكي الرسمي للتوزيعة الإخبارية لـ Backdrop CMS!
 
